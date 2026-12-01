@@ -1,0 +1,9 @@
+# ICE Entertainment: data warehouse and data governance
+
+Enterprise Data Management (Deakin). Grade: High Distinction (83).
+
+**Data warehouse (group project).** We built a data warehouse so ICE could analyse profitability in one place: a Bronze, Silver and Gold layered design, a multi-fact star schema in MySQL, Pentaho ETL with slowly changing dimensions (type 2) and currency conversion to USD, and five profitability queries. My part was designing the star schema and data model, and writing the report.
+
+**Data governance (individual).** The starting question was simple: who owns the definition of "Active Customer"? Different teams counted it differently. I traced where the definitions split, proposed clear data ownership, scored ICE's data maturity at 46.6 out of 100 using the TDWI model, reviewed data ethics using the Five Ps, checked practices against privacy principles, and recommended three actions in the order they should happen.
+
+In India, the privacy part of this maps directly to the DPDP Act 2023.

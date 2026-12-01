@@ -1,0 +1,9 @@
+# EcoMoveUS: predicting hourly e-scooter demand
+
+Individual assignment, Machine Learning in Business (Deakin). Python.
+
+The goal was to predict how many scooters would be rented each hour, so the operator could place scooters where they'd be needed. The data had 8,734 hourly records with weather and time features.
+
+My first model scored an R² of 0.975. That looked too good, so I dug in and found two columns that add up exactly to the target. The model was simply reading the answer. After removing them, Random Forest gave an honest R² of 0.67 against 0.33 for linear regression, with training and test scores close together.
+
+This is the project I mention most in interviews, because the main lesson wasn't the model. It was learning to be suspicious of a result that looks perfect.
