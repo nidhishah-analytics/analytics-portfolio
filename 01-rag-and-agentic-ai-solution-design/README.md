@@ -12,3 +12,6 @@ The brief for HorizonGrid wasn't "build a model". It was "work out where AI actu
 The part I spent the most time on was the RAG design: how documents are split into chunks, how the right chunks are retrieved, and how the answer points back to its source so a user can check it. I also kept a human in the loop for any decision with real consequences.
 
 I think the same setup would work very well in education. For example, a university assistant that answers student questions from course guides and policies, with every answer linked to the official page, and the hard cases passed to staff.
+
+## Files in this folder
+- [HorizonGrid_AI_Solution_Design_Report.pdf](HorizonGrid_AI_Solution_Design_Report.pdf): full report, including the solution canvases in the appendix
