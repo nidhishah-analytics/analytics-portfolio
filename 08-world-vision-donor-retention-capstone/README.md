@@ -1,7 +1,7 @@
 # World Vision Australia: donor retention (capstone)
 
 Team of 4: Mili Saxena, Nidhi Shah, Raghav Agarwal and Ruhani Patel.
-Decision Analytics in Practice, Deakin capstone with a real client. Grade: High Distinction.
+Capstone project with a real client.
 
 This page is a description only. No client data or client material is shared here.
 

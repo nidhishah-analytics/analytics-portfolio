@@ -1,6 +1,6 @@
 # SharkNinja: agentic AI workflow, AI business case and responsible AI
 
-Three assignments from Value of Information (Deakin), all on the same company.
+Three projects on the same company (two individual, one team).
 
 **Agentic AI workflow (individual).** I designed an "insight to innovation" workflow where an AI agent turns business insight into product ideas, with clear points where a person reviews and approves. I looked at it through information asymmetry (who knows what, and who doesn't) and set out risk controls using the NIST AI Risk Management Framework: govern, map, measure, manage.
 
@@ -8,8 +8,9 @@ Three assignments from Value of Information (Deakin), all on the same company.
 
 **IT strategy (individual).** Business Model Canvas, IT portfolio and VRIO analysis, using facts from SharkNinja's 10-K.
 
-Put together, this is close to what an AI Centre of Excellence does: decide which use cases are worth it, make the business case, and set the guardrails before scaling.
+Put together, this is the groundwork any company needs before scaling AI: decide which use cases are worth it, make the business case, and set the guardrails first.
 
 ## Files in this folder
+- [SharkNinja_IT_Strategy_Report.pdf](SharkNinja_IT_Strategy_Report.pdf): IT strategy: Business Model Canvas, IT portfolio and VRIO (individual)
 - [SharkNinja_Agentic_AI_Workflow_Report.pdf](SharkNinja_Agentic_AI_Workflow_Report.pdf): agentic AI workflow, information asymmetry and the risk and governance matrix (individual)
 - [CircularCare_AI_Repair_Intelligence_Report.pdf](CircularCare_AI_Repair_Intelligence_Report.pdf): AI repair-diagnosis business case (team report)

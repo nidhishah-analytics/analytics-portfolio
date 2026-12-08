@@ -1,6 +1,6 @@
 # HorizonGrid: designing an AI solution with LLMs, RAG and agents
 
-Individual assignment, Advanced AI for Business (Deakin).
+Individual project.
 
 The brief for HorizonGrid wasn't "build a model". It was "work out where AI actually helps, and design it properly". So I split the problem into parts and matched a different technique to each one:
 
@@ -11,7 +11,7 @@ The brief for HorizonGrid wasn't "build a model". It was "work out where AI actu
 
 The part I spent the most time on was the RAG design: how documents are split into chunks, how the right chunks are retrieved, and how the answer points back to its source so a user can check it. I also kept a human in the loop for any decision with real consequences.
 
-I think the same setup would work very well in education. For example, a university assistant that answers student questions from course guides and policies, with every answer linked to the official page, and the hard cases passed to staff.
+The same setup suits any organisation with a lot of internal documents, such as a bank, a hospital or a customer-support team: an assistant answers routine questions with a link to the official source, and the hard cases go to a person.
 
 ## Files in this folder
 - [HorizonGrid_AI_Solution_Design_Report.pdf](HorizonGrid_AI_Solution_Design_Report.pdf): full report, including the solution canvases in the appendix

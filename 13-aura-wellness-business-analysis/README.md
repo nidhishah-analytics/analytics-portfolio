@@ -1,6 +1,6 @@
 # Aura Wellness: business analysis from problem to solution design
 
-Digital Business Analysis (Deakin). Grade: Distinction (76).
+Three-part project (one individual, two team).
 
 This ran over three assignments on the same business.
 
@@ -11,3 +11,8 @@ This ran over three assignments on the same business.
 **Modelling the solution (team).** UML use case, sequence and class diagrams, and BPMN process maps.
 
 This is the closest of my projects to day-to-day consulting work: talking to stakeholders, pinning down what they actually need, and writing it down clearly enough for a tech team to build.
+
+## Files in this folder
+- [Aura_Wellness_Part1_Business_Analysis.pdf](Aura_Wellness_Part1_Business_Analysis.pdf): BACCM, SWOT/TOWS and stakeholder plan (individual)
+- [Aura_Wellness_Part2_Requirements_Team.pdf](Aura_Wellness_Part2_Requirements_Team.pdf): proposal matrix, House of Quality and user stories (team)
+- [Aura_Wellness_Part3_Solution_Modelling_Team.pdf](Aura_Wellness_Part3_Solution_Modelling_Team.pdf): UML and BPMN models (team)

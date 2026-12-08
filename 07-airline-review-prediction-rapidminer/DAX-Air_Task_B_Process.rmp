@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?><process version="12.0.001">
+  <context>
+    <input/>
+    <output/>
+    <macros/>
+  </context>
+  <operator activated="true" class="process" compatibility="12.0.001" expanded="true" name="Process">
+    <parameter key="logverbosity" value="init"/>
+    <parameter key="random_seed" value="2001"/>
+    <parameter key="send_mail" value="never"/>
+    <parameter key="notification_email" value=""/>
+    <parameter key="process_duration_for_mail" value="30"/>
+    <parameter key="encoding" value="SYSTEM"/>
+    <process expanded="true">
+      <operator activated="true" class="read_excel" compatibility="12.0.001" expanded="true" height="68" name="Read Excel" width="90" x="45" y="34">
+        <parameter key="excel_file" value="C:\Users\hp\Downloads\A1 Data1.xlsx"/>
+        <parameter key="sheet_selection" value="sheet number"/>
+        <parameter key="sheet_number" value="1"/>
+        <parameter key="imported_cell_range" value="A1"/>
+        <parameter key="encoding" value="SYSTEM"/>
+        <parameter key="use_header_row" value="true"/>
+        <parameter key="header_row" value="1"/>
+        <parameter key="first_row_as_names" value="true"/>
+        <list key="annotations"/>
+        <parameter key="date_format" value=""/>
+        <parameter key="time_zone" value="Asia/Calcutta"/>
+        <parameter key="locale" value="English (United States)"/>
+        <parameter key="read_all_values_as_polynominal" value="false"/>
+        <list key="data_set_meta_data_information">
+          <parameter key="0" value="Airline Name.true.polynominal.attribute"/>
+          <parameter key="1" value="id.true.integer.attribute"/>
+          <parameter key="2" value="Customer Type.true.polynominal.attribute"/>
+          <parameter key="3" value="Age.true.integer.attribute"/>
+          <parameter key="4" value="Customer Country.true.polynominal.attribute"/>
+          <parameter key="5" value="Type of Travel.true.polynominal.attribute"/>
+          <parameter key="6" value="Class.true.polynominal.attribute"/>
+          <parameter key="7" value="Flight Distance.true.integer.attribute"/>
+          <parameter key="8" value="Inflight wifi service.true.integer.attribute"/>
+          <parameter key="9" value="Departure/Arrival time convenient.true.integer.attribute"/>
+          <parameter key="10" value="Ease of Online booking.true.integer.attribute"/>
+          <parameter key="11" value="Gate location.true.integer.attribute"/>
+          <parameter key="12" value="Food and drink.true.integer.attribute"/>
+          <parameter key="13" value="Online boarding.true.integer.attribute"/>
+          <parameter key="14" value="Seat comfort.true.integer.attribute"/>
+          <parameter key="15" value="Inflight entertainment.true.integer.attribute"/>
+          <parameter key="16" value="On-board service.true.integer.attribute"/>
+          <parameter key="17" value="Leg room service.true.integer.attribute"/>
+          <parameter key="18" value="Baggage handling.true.integer.attribute"/>
+          <parameter key="19" value="Checkin service.true.integer.attribute"/>
+          <parameter key="20" value="Inflight service.true.integer.attribute"/>
+          <parameter key="21" value="Cleanliness.true.integer.attribute"/>
+          <parameter key="22" value="Departure Delay in Minutes.true.integer.attribute"/>
+          <parameter key="23" value="Arrival Delay in Minutes.true.integer.attribute"/>
+          <parameter key="24" value="satisfaction.true.polynominal.attribute"/>
+        </list>
+        <parameter key="read_not_matching_values_as_missings" value="true"/>
+      </operator>
+      <operator activated="true" class="filter_examples" compatibility="12.0.001" expanded="true" height="103" name="Filter Examples" width="90" x="179" y="34">
+        <parameter key="parameter_expression" value=""/>
+        <parameter key="condition_class" value="no_missing_attributes"/>
+        <parameter key="invert_filter" value="false"/>
+        <list key="filters_list">
+          <parameter key="filters_entry_key" value="null.contains."/>
+        </list>
+        <parameter key="filters_logic_and" value="true"/>
+        <parameter key="filters_check_metadata" value="true"/>
+      </operator>
+      <operator activated="true" class="blending:select_attributes" compatibility="12.0.001" expanded="true" height="82" name="Select Attributes" width="90" x="380" y="34">
+        <parameter key="type" value="exclude attributes"/>
+        <parameter key="attribute_filter_type" value="one attribute"/>
+        <parameter key="select_attribute" value="id"/>
+        <parameter key="select_subset" value=""/>
+        <parameter key="also_apply_to_special_attributes_(id,_label..)" value="false"/>
+      </operator>
+      <operator activated="true" class="blending:sort" compatibility="12.0.001" expanded="true" height="82" name="Sort" width="90" x="581" y="34">
+        <list key="sort_by">
+          <parameter key="Class" value="ascending"/>
+        </list>
+      </operator>
+      <operator activated="true" class="blending:set_role" compatibility="12.0.001" expanded="true" height="82" name="Set Role" width="90" x="782" y="34">
+        <list key="set_roles">
+          <parameter key="satisfaction" value="label"/>
+        </list>
+      </operator>
+      <operator activated="true" class="blending:split_data" compatibility="12.0.001" expanded="true" height="145" name="Split Data" width="90" x="313" y="442">
+        <enumeration key="partitions">
+          <parameter key="ratio" value="0.7"/>
+          <parameter key="ratio" value="0.3"/>
+          <parameter key="ratio" value="0.7"/>
+          <parameter key="ratio" value="0.3"/>
+        </enumeration>
+        <parameter key="sampling_type" value="shuffled sampling"/>
+        <parameter key="use_local_random_seed" value="true"/>
+        <parameter key="local_random_seed" value="1992"/>
+      </operator>
+      <operator activated="true" class="concurrency:parallel_decision_tree" compatibility="12.0.001" expanded="true" height="103" name="Decision Tree" width="90" x="514" y="391">
+        <parameter key="criterion" value="gain_ratio"/>
+        <parameter key="maximal_depth" value="10"/>
+        <parameter key="apply_pruning" value="true"/>
+        <parameter key="confidence" value="0.1"/>
+        <parameter key="apply_prepruning" value="true"/>
+        <parameter key="minimal_gain" value="0.01"/>
+        <parameter key="minimal_leaf_size" value="2"/>
+        <parameter key="minimal_size_for_split" value="4"/>
+        <parameter key="number_of_prepruning_alternatives" value="3"/>
+      </operator>
+      <operator activated="true" class="apply_model" compatibility="12.0.001" expanded="true" height="82" name="Apply Model" width="90" x="648" y="391">
+        <list key="application_parameters"/>
+      </operator>
+      <operator activated="true" class="performance" compatibility="12.0.001" expanded="true" height="82" name="Performance" width="90" x="782" y="391">
+        <parameter key="use_example_weights" value="true"/>
+      </operator>
+      <operator activated="true" class="k_nn" compatibility="12.0.001" expanded="true" height="82" name="k-NN" width="90" x="447" y="697">
+        <parameter key="k" value="5"/>
+        <parameter key="weighted_vote" value="true"/>
+        <parameter key="measure_types" value="MixedMeasures"/>
+        <parameter key="mixed_measure" value="MixedEuclideanDistance"/>
+        <parameter key="nominal_measure" value="NominalDistance"/>
+        <parameter key="numerical_measure" value="EuclideanDistance"/>
+        <parameter key="divergence" value="GeneralizedIDivergence"/>
+        <parameter key="kernel_type" value="radial"/>
+        <parameter key="kernel_gamma" value="1.0"/>
+        <parameter key="kernel_sigma1" value="1.0"/>
+        <parameter key="kernel_sigma2" value="0.0"/>
+        <parameter key="kernel_sigma3" value="2.0"/>
+        <parameter key="kernel_degree" value="3.0"/>
+        <parameter key="kernel_shift" value="1.0"/>
+        <parameter key="kernel_a" value="1.0"/>
+        <parameter key="kernel_b" value="0.0"/>
+      </operator>
+      <operator activated="true" class="apply_model" compatibility="12.0.001" expanded="true" height="82" name="Apply Model (2)" width="90" x="648" y="697">
+        <list key="application_parameters"/>
+      </operator>
+      <operator activated="true" class="performance" compatibility="12.0.001" expanded="true" height="82" name="Performance (2)" width="90" x="782" y="697">
+        <parameter key="use_example_weights" value="true"/>
+      </operator>
+      <connect from_op="Read Excel" from_port="output" to_op="Filter Examples" to_port="example set input"/>
+      <connect from_op="Filter Examples" from_port="example set output" to_op="Select Attributes" to_port="example set input"/>
+      <connect from_op="Select Attributes" from_port="example set output" to_op="Sort" to_port="example set input"/>
+      <connect from_op="Sort" from_port="example set output" to_op="Set Role" to_port="example set input"/>
+      <connect from_op="Set Role" from_port="example set output" to_op="Split Data" to_port="example set"/>
+      <connect from_op="Split Data" from_port="partition 1" to_op="Decision Tree" to_port="training set"/>
+      <connect from_op="Split Data" from_port="partition 2" to_op="Apply Model" to_port="unlabelled data"/>
+      <connect from_op="Split Data" from_port="partition 3" to_op="k-NN" to_port="training set"/>
+      <connect from_op="Split Data" from_port="partition 4" to_op="Apply Model (2)" to_port="unlabelled data"/>
+      <connect from_op="Decision Tree" from_port="model" to_op="Apply Model" to_port="model"/>
+      <connect from_op="Apply Model" from_port="labelled data" to_op="Performance" to_port="labelled data"/>
+      <connect from_op="Performance" from_port="performance" to_port="result 2"/>
+      <connect from_op="k-NN" from_port="model" to_op="Apply Model (2)" to_port="model"/>
+      <connect from_op="Apply Model (2)" from_port="labelled data" to_op="Performance (2)" to_port="labelled data"/>
+      <connect from_op="Performance (2)" from_port="performance" to_port="result 1"/>
+      <portSpacing port="source_input 1" spacing="0"/>
+      <portSpacing port="sink_result 1" spacing="0"/>
+      <portSpacing port="sink_result 2" spacing="0"/>
+      <portSpacing port="sink_result 3" spacing="0"/>
+      <description align="center" color="blue" colored="true" height="238" resized="true" width="126" x="21" y="117">Imports the cleaned dataset into RapidMiner. No transformations are applied, ensuring the modelling process uses consistent, unaltered Business Class records.</description>
+      <description align="center" color="purple" colored="true" height="203" resized="true" width="136" x="165" y="150">Removes records with missing values, ensuring clean, complete data inputs and preventing model errors caused by incomplete or undefined attribute values</description>
+      <description align="center" color="purple" colored="true" height="180" resized="true" width="165" x="341" y="133">Excludes the id attribute, removing non-predictive identifiers and reducing noise to ensure models train only on behaviourally relevant variables.</description>
+      <description align="center" color="purple" colored="true" height="139" resized="false" width="180" x="539" y="126">Sorts the dataset by Class in ascending order, standardising record arrangement and ensuring consistent downstream processing for modelling and evaluation.</description>
+      <description align="center" color="purple" colored="true" height="122" resized="false" width="180" x="737" y="131">Assigns satisfaction as the label, defining the target class for prediction and enabling supervised learning model training and evaluation.</description>
+      <description align="center" color="purple" colored="true" height="122" resized="false" width="180" x="102" y="458">Divides the dataset into 70% training and 30% testing, ensuring models learn patterns first and are evaluated reliably using unseen instances.</description>
+      <description align="center" color="green" colored="true" height="139" resized="false" width="180" x="441" y="528">Constructs a rule-based classifier using hierarchical splits on predictor attributes to identify patterns distinguishing satisfied from unsatisfied travellers.</description>
+      <description align="center" color="green" colored="true" height="125" resized="true" width="145" x="637" y="535">Applies the trained Decision Tree to the unseen test partition to generate predicted satisfaction labels.</description>
+      <description align="center" color="orange" colored="true" height="151" resized="true" width="170" x="798" y="518">Evaluates Decision Tree predictions using accuracy and class-level precision/recall, enabling comparison of model effectiveness.</description>
+      <description align="center" color="green" colored="true" height="139" resized="false" width="180" x="383" y="814">Implements a distance-based classifier that predicts satisfaction by comparing each traveller to its closest historical instances (k neighbours).</description>
+      <description align="center" color="green" colored="true" height="132" resized="true" width="135" x="608" y="822">Uses the trained k-NN model to classify test records based on similarity to training examples.</description>
+      <description align="center" color="orange" colored="true" height="129" resized="true" width="180" x="780" y="836">Computes performance metrics for k-NN predictions, enabling benchmarking against the Decision Tree to determine the superior classifier.</description>
+    </process>
+  </operator>
+</process>

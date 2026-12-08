@@ -1,6 +1,6 @@
 # EV Reddit comments: sentiment analysis and topic modelling
 
-Individual assignment, Advanced AI for Business (Deakin). Python, VADER, TF-IDF and LDA.
+Individual project. Python, NLTK, VADER, TF-IDF and LDA.
 
 I analysed 1,330 Reddit comments about electric vehicles to see how people feel about them and what they talk about.
 
@@ -10,7 +10,7 @@ I analysed 1,330 Reddit comments about electric vehicles to see how people feel 
 
 One thing I'd change: I ran VADER on the cleaned text, so a word like "not" could be removed and flip the meaning of a comment. Now I keep the raw text for sentiment and the cleaned text for topic modelling.
 
-The same pipeline would work on student feedback. A university could see what students are unhappy about, and why, without reading thousands of comments.
+The same pipeline works on any customer or employee feedback, such as product reviews, support tickets or survey comments: it shows what people are unhappy about, and why, without anyone reading thousands of comments.
 
 ## Files in this folder
 - [EV_Reddit_Sentiment_Topic_Modelling.ipynb](EV_Reddit_Sentiment_Topic_Modelling.ipynb): Python notebook

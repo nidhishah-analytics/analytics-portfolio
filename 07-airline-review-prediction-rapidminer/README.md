@@ -1,6 +1,6 @@
 # DAX-Air: predicting outcomes from airline reviews in RapidMiner
 
-Individual assignment, Predictive Analytics (Deakin). RapidMiner.
+Individual project. RapidMiner.
 
 Using 20,000 airline passenger reviews, I built and compared classification models in RapidMiner.
 
@@ -8,3 +8,8 @@ Using 20,000 airline passenger reviews, I built and compared classification mode
 - k-nearest neighbours: 66%.
 
 The decision tree was clearly better, and it is also easy to explain because you can read the rules it learned. If I did it again, I'd check the class balance before comparing accuracy, and look at precision and recall as well.
+
+## Files in this folder
+- [DAX-Air_Report.pdf](DAX-Air_Report.pdf): report
+- [DAX-Air_Task_A_Process.rmp](DAX-Air_Task_A_Process.rmp): RapidMiner process for task A (opens in RapidMiner / Altair AI Studio)
+- [DAX-Air_Task_B_Process.rmp](DAX-Air_Task_B_Process.rmp): RapidMiner process for task B

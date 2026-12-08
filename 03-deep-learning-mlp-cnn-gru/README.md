@@ -1,6 +1,6 @@
 # Deep learning: three models for three kinds of data
 
-Individual assignment, Advanced AI for Business (Deakin). Built in Python.
+Individual project. Built in Python (TensorFlow, scikit-learn).
 
 I built one neural network for tabular data, one for images and one for a time series. For each I set up a simple baseline first, because a deep model is only worth it if it clearly beats something simple.
 

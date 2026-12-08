@@ -1,6 +1,6 @@
 # Markowitz efficient frontier in Python, checked in Excel
 
-Individual assignment, Investments and Portfolio Management (Deakin). Python and Excel Solver.
+Individual project. Python and Excel Solver.
 
 I took 5 years of daily log returns for 10 ASX stocks and built the efficient frontier in Python, with and without short selling. Then I solved the same problem again in Excel Solver to check my code. The results matched to within 0.0001.
 
@@ -10,3 +10,10 @@ I took 5 years of daily log returns for 10 ASX stocks and built the efficient fr
 So the optimised mix gives about the same return with noticeably less risk. Targets of around 5 to 6% sit below the minimum-variance point, on the part of the curve no sensible investor would choose.
 
 I also wrote a short memo critiquing portfolio advice from an AI assistant ("AnalystGPT"), pointing out where it sounded confident but wasn't backed by the numbers.
+
+## Files in this folder
+- [Markowitz_Efficient_Frontier_Report.pdf](Markowitz_Efficient_Frontier_Report.pdf): report, including the AnalystGPT critique
+- [Markowitz_Efficient_Frontier.ipynb](Markowitz_Efficient_Frontier.ipynb): Python notebook
+- [Markowitz_Efficient_Frontier_Solver.xlsx](Markowitz_Efficient_Frontier_Solver.xlsx): Excel Solver model used to check the Python results
+
+The notebook was run in Google Colab; the raw price dataset isn't included, so the saved outputs show the results from my original run.

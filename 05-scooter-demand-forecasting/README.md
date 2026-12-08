@@ -1,6 +1,6 @@
 # EcoMoveUS: predicting hourly e-scooter demand
 
-Individual assignment, Machine Learning in Business (Deakin). Python.
+Individual project. Python.
 
 The goal was to predict how many scooters would be rented each hour, so the operator could place scooters where they'd be needed. The data had 8,734 hourly records with weather and time features.
 
