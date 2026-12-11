@@ -11,14 +11,14 @@ LinkedIn: https://linkedin.com/in/nidhishah-analytics
 |---|---|
 | Data / BI analyst | [Capstone dashboards](08-world-vision-donor-retention-capstone/), [Power BI dashboards](09-medihealth-powerbi-dashboards/), [SQL segmentation](12-smartstream-sql-customer-segmentation/), [Data warehouse](11-ice-data-warehouse-and-governance/) |
 | Business analyst | [Aura Wellness](13-aura-wellness-business-analysis/), [Capstone](08-world-vision-donor-retention-capstone/), [AI business case](02-agentic-ai-workflow-and-responsible-ai/), [Data governance](11-ice-data-warehouse-and-governance/) |
-| Data science / machine learning | [Demand forecasting](05-scooter-demand-forecasting/), [Deep learning](03-deep-learning-mlp-cnn-gru/), [NLP](04-nlp-sentiment-and-topic-modelling/), [Risk classification](06-road-risk-classification/) |
+| Data science / machine learning | [Demand forecasting](05-scooter-demand-forecasting/), [Deep learning](03-deep-learning-mlp-cnn-gru/), [NLP](04-nlp-sentiment-and-topic-modelling/), [Risk classification](06-road-risk-classification/), [Methods9 regression](18-methods9-regression-modelling/) |
 | AI / generative AI | [LLM, RAG and agents](01-rag-and-agentic-ai-solution-design/), [Agentic AI and responsible AI](02-agentic-ai-workflow-and-responsible-ai/) |
 | Finance / risk analytics | [Markowitz frontier](14-markowitz-efficient-frontier/), [Credit risk](10-harbourline-credit-risk-tableau/), [Repo market](15-us-repo-market-analysis/), [Monte Carlo pricing](16-pricing-monte-carlo-simulation/) |
 
 ## Business intelligence and dashboards
 - [World Vision Australia donor retention capstone](08-world-vision-donor-retention-capstone/) (Power BI, real client, team)
 - [Emergency department dashboards](09-medihealth-powerbi-dashboards/) (Power BI)
-- [Credit risk dashboard for a bank](10-harbourline-credit-risk-tableau/) (Tableau, Excel regression)
+- [Credit risk dashboard for a bank](10-harbourline-credit-risk-tableau/) (Tableau)
 
 ## Data management and SQL
 - [Data warehouse and data governance](11-ice-data-warehouse-and-governance/) (MySQL, Pentaho)
@@ -42,6 +42,7 @@ LinkedIn: https://linkedin.com/in/nidhishah-analytics
 - [Markowitz efficient frontier](14-markowitz-efficient-frontier/) (Python, checked in Excel)
 - [US repo market health check](15-us-repo-market-analysis/)
 - [Choosing a price with Monte Carlo simulation](16-pricing-monte-carlo-simulation/) (Excel)
+- [Methods9: regression modelling for five client companies](18-methods9-regression-modelling/)
 - [Stock trading simulations](17-stock-trading-simulations/) (US and ASX)
 
 Tools I've used across these: Python, SQL (MySQL, BigQuery), Power BI, Tableau, Excel and Solver, RapidMiner, Pentaho.

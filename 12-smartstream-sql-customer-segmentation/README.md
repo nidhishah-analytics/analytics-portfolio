@@ -9,9 +9,9 @@ The clearest finding: 555 customers drove $205,766 of Nest-USA revenue, while gi
 One fix I'd make: I calculated recency from today's date, so the results would change every day. In real work I'd anchor it to a fixed snapshot date so anyone can reproduce the numbers.
 
 ## Files in this folder
-- [smartstream_part1_rfm_segmentation.sql](smartstream_part1_rfm_segmentation.sql): part 1 SQL code (BigQuery)
-- [smartstream_part2_customer_behaviour.sql](smartstream_part2_customer_behaviour.sql): part 2 SQL code (BigQuery)
-- [SmartStream_RFM_Segmentation_Report.pdf](SmartStream_RFM_Segmentation_Report.pdf): part 1 report: RFM segmentation
-- [SmartStream_Part1_SQL_Queries.pdf](SmartStream_Part1_SQL_Queries.pdf): part 1 queries with result screenshots
-- [SmartStream_Customer_Behaviour_Report.pdf](SmartStream_Customer_Behaviour_Report.pdf): part 2 report: customer behaviour
-- [SmartStream_Part2_SQL_Queries.pdf](SmartStream_Part2_SQL_Queries.pdf): part 2 queries with result screenshots
+- [smartstream_part1_rfm_segmentation.sql](smartstream_part1_rfm_segmentation.sql): part 1 SQL code (BigQuery) ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/12-smartstream-sql-customer-segmentation/smartstream_part1_rfm_segmentation.sql))
+- [smartstream_part2_customer_behaviour.sql](smartstream_part2_customer_behaviour.sql): part 2 SQL code (BigQuery) ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/12-smartstream-sql-customer-segmentation/smartstream_part2_customer_behaviour.sql))
+- [SmartStream_RFM_Segmentation_Report.pdf](SmartStream_RFM_Segmentation_Report.pdf): part 1 report: RFM segmentation ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/12-smartstream-sql-customer-segmentation/SmartStream_RFM_Segmentation_Report.pdf))
+- [SmartStream_Part1_SQL_Queries.pdf](SmartStream_Part1_SQL_Queries.pdf): part 1 queries with result screenshots ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/12-smartstream-sql-customer-segmentation/SmartStream_Part1_SQL_Queries.pdf))
+- [SmartStream_Customer_Behaviour_Report.pdf](SmartStream_Customer_Behaviour_Report.pdf): part 2 report: customer behaviour ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/12-smartstream-sql-customer-segmentation/SmartStream_Customer_Behaviour_Report.pdf))
+- [SmartStream_Part2_SQL_Queries.pdf](SmartStream_Part2_SQL_Queries.pdf): part 2 queries with result screenshots ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/12-smartstream-sql-customer-segmentation/SmartStream_Part2_SQL_Queries.pdf))

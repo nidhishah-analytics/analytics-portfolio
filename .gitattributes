@@ -1,2 +1,11 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Treat reports, models and processes as binary so GitHub never handles them as text
+*.pdf  binary
+*.xlsx binary
+*.docx binary
+*.pptx binary
+*.png  binary
+*.jpg  binary
+*.rmp  -text

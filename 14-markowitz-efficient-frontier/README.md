@@ -12,8 +12,8 @@ So the optimised mix gives about the same return with noticeably less risk. Targ
 I also wrote a short memo critiquing portfolio advice from an AI assistant ("AnalystGPT"), pointing out where it sounded confident but wasn't backed by the numbers.
 
 ## Files in this folder
-- [Markowitz_Efficient_Frontier_Report.pdf](Markowitz_Efficient_Frontier_Report.pdf): report, including the AnalystGPT critique
-- [Markowitz_Efficient_Frontier.ipynb](Markowitz_Efficient_Frontier.ipynb): Python notebook
-- [Markowitz_Efficient_Frontier_Solver.xlsx](Markowitz_Efficient_Frontier_Solver.xlsx): Excel Solver model used to check the Python results
+- [Markowitz_Efficient_Frontier_Report.pdf](Markowitz_Efficient_Frontier_Report.pdf): report, including the AnalystGPT critique ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/14-markowitz-efficient-frontier/Markowitz_Efficient_Frontier_Report.pdf))
+- [Markowitz_Efficient_Frontier.ipynb](Markowitz_Efficient_Frontier.ipynb): Python notebook ([open in nbviewer](https://nbviewer.org/github/nidhishah-analytics/analytics-portfolio/blob/main/14-markowitz-efficient-frontier/Markowitz_Efficient_Frontier.ipynb))
+- [Markowitz_Efficient_Frontier_Solver.xlsx](Markowitz_Efficient_Frontier_Solver.xlsx): Excel Solver model used to check the Python results ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/14-markowitz-efficient-frontier/Markowitz_Efficient_Frontier_Solver.xlsx))
 
 The notebook was run in Google Colab; the raw price dataset isn't included, so the saved outputs show the results from my original run.

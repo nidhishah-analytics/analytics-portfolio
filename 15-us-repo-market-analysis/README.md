@@ -9,6 +9,6 @@ One question I'd expect in an interview is why the curve looked inverted in Dece
 For Indian markets, the same approach applies to the RBI repo rate, TREPS and MIBOR.
 
 ## Files in this folder
-- [US_Repo_Market_Report.pdf](US_Repo_Market_Report.pdf): report
+- [US_Repo_Market_Report.pdf](US_Repo_Market_Report.pdf): report ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/15-us-repo-market-analysis/US_Repo_Market_Report.pdf))
 
 The rate data came from a licensed market-data provider, so the dataset and workbook aren't shared.

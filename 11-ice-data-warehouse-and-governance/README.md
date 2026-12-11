@@ -9,7 +9,7 @@ Data warehouse (team) and data governance (individual).
 In India, the privacy part of this maps directly to the DPDP Act 2023.
 
 ## Files in this folder
-- [ICE_Data_Warehouse_Report_Team.pdf](ICE_Data_Warehouse_Report_Team.pdf): data warehouse design report (team)
-- [ICE_Data_Warehouse_Presentation_Team.pdf](ICE_Data_Warehouse_Presentation_Team.pdf): presentation slides (team)
-- [dim_date_mysql.sql](dim_date_mysql.sql): SQL script for the date dimension
-- [ICE_Data_Governance_Report.pdf](ICE_Data_Governance_Report.pdf): data governance assessment (individual)
+- [ICE_Data_Warehouse_Report_Team.pdf](ICE_Data_Warehouse_Report_Team.pdf): data warehouse design report (team) ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/11-ice-data-warehouse-and-governance/ICE_Data_Warehouse_Report_Team.pdf))
+- [ICE_Data_Warehouse_Presentation_Team.pdf](ICE_Data_Warehouse_Presentation_Team.pdf): presentation slides (team) ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/11-ice-data-warehouse-and-governance/ICE_Data_Warehouse_Presentation_Team.pdf))
+- [dim_date_mysql.sql](dim_date_mysql.sql): SQL script for the date dimension ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/11-ice-data-warehouse-and-governance/dim_date_mysql.sql))
+- [ICE_Data_Governance_Report.pdf](ICE_Data_Governance_Report.pdf): data governance assessment (individual) ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/11-ice-data-warehouse-and-governance/ICE_Data_Governance_Report.pdf))

@@ -13,7 +13,7 @@ One thing I'd change: I ran VADER on the cleaned text, so a word like "not" coul
 The same pipeline works on any customer or employee feedback, such as product reviews, support tickets or survey comments: it shows what people are unhappy about, and why, without anyone reading thousands of comments.
 
 ## Files in this folder
-- [EV_Reddit_Sentiment_Topic_Modelling.ipynb](EV_Reddit_Sentiment_Topic_Modelling.ipynb): Python notebook
-- [EV_Reddit_Text_Mining_Report.pdf](EV_Reddit_Text_Mining_Report.pdf): report
+- [EV_Reddit_Sentiment_Topic_Modelling.ipynb](EV_Reddit_Sentiment_Topic_Modelling.ipynb): Python notebook ([open in nbviewer](https://nbviewer.org/github/nidhishah-analytics/analytics-portfolio/blob/main/04-nlp-sentiment-and-topic-modelling/EV_Reddit_Sentiment_Topic_Modelling.ipynb))
+- [EV_Reddit_Text_Mining_Report.pdf](EV_Reddit_Text_Mining_Report.pdf): report ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/04-nlp-sentiment-and-topic-modelling/EV_Reddit_Text_Mining_Report.pdf))
 
 The notebooks were run in Google Colab. The datasets aren't included, so the saved outputs show the results from my original run.

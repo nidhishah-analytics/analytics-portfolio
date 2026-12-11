@@ -11,6 +11,6 @@ Three projects on the same company (two individual, one team).
 Put together, this is the groundwork any company needs before scaling AI: decide which use cases are worth it, make the business case, and set the guardrails first.
 
 ## Files in this folder
-- [SharkNinja_IT_Strategy_Report.pdf](SharkNinja_IT_Strategy_Report.pdf): IT strategy: Business Model Canvas, IT portfolio and VRIO (individual)
-- [SharkNinja_Agentic_AI_Workflow_Report.pdf](SharkNinja_Agentic_AI_Workflow_Report.pdf): agentic AI workflow, information asymmetry and the risk and governance matrix (individual)
-- [CircularCare_AI_Repair_Intelligence_Report.pdf](CircularCare_AI_Repair_Intelligence_Report.pdf): AI repair-diagnosis business case (team report)
+- [SharkNinja_IT_Strategy_Report.pdf](SharkNinja_IT_Strategy_Report.pdf): IT strategy: Business Model Canvas, IT portfolio and VRIO (individual) ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/02-agentic-ai-workflow-and-responsible-ai/SharkNinja_IT_Strategy_Report.pdf))
+- [SharkNinja_Agentic_AI_Workflow_Report.pdf](SharkNinja_Agentic_AI_Workflow_Report.pdf): agentic AI workflow, information asymmetry and the risk and governance matrix (individual) ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/02-agentic-ai-workflow-and-responsible-ai/SharkNinja_Agentic_AI_Workflow_Report.pdf))
+- [CircularCare_AI_Repair_Intelligence_Report.pdf](CircularCare_AI_Repair_Intelligence_Report.pdf): AI repair-diagnosis business case (team report) ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/02-agentic-ai-workflow-and-responsible-ai/CircularCare_AI_Repair_Intelligence_Report.pdf))

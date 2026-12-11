@@ -13,5 +13,5 @@ Most of the work was deciding what each manager actually needs to see to make a 
 In a group assignment for the same unit, we normalised data for three hospital areas from 1NF to 3NF. I checked the keys and put the report together.
 
 ## Files in this folder
-- [MediHealth_Power_BI_Dashboards_Report.pdf](MediHealth_Power_BI_Dashboards_Report.pdf): the three Power BI dashboards, with screenshots (individual)
-- [MediHealth_Database_Design_Report_Team.pdf](MediHealth_Database_Design_Report_Team.pdf): database normalisation, 1NF to 3NF (team report)
+- [MediHealth_Power_BI_Dashboards_Report.pdf](MediHealth_Power_BI_Dashboards_Report.pdf): the three Power BI dashboards, with screenshots (individual) ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/09-medihealth-powerbi-dashboards/MediHealth_Power_BI_Dashboards_Report.pdf))
+- [MediHealth_Database_Design_Report_Team.pdf](MediHealth_Database_Design_Report_Team.pdf): database normalisation, 1NF to 3NF (team report) ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/09-medihealth-powerbi-dashboards/MediHealth_Database_Design_Report_Team.pdf))

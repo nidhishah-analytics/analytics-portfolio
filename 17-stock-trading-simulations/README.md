@@ -9,5 +9,5 @@ Two StockTrak trading simulations: US markets and the ASX.
 I include both rounds because the improvement between them is the point.
 
 ## Files in this folder
-- [StockTrak_US_Trading_Journal.pdf](StockTrak_US_Trading_Journal.pdf): round 1: US markets trading journal
-- [StockTrak_ASX_Trading_Report.pdf](StockTrak_ASX_Trading_Report.pdf): round 2: ASX trading report
+- [StockTrak_US_Trading_Journal.pdf](StockTrak_US_Trading_Journal.pdf): round 1: US markets trading journal ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/17-stock-trading-simulations/StockTrak_US_Trading_Journal.pdf))
+- [StockTrak_ASX_Trading_Report.pdf](StockTrak_ASX_Trading_Report.pdf): round 2: ASX trading report ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/17-stock-trading-simulations/StockTrak_ASX_Trading_Report.pdf))

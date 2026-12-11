@@ -14,4 +14,4 @@ The part I spent the most time on was the RAG design: how documents are split in
 The same setup suits any organisation with a lot of internal documents, such as a bank, a hospital or a customer-support team: an assistant answers routine questions with a link to the official source, and the hard cases go to a person.
 
 ## Files in this folder
-- [HorizonGrid_AI_Solution_Design_Report.pdf](HorizonGrid_AI_Solution_Design_Report.pdf): full report, including the solution canvases in the appendix
+- [HorizonGrid_AI_Solution_Design_Report.pdf](HorizonGrid_AI_Solution_Design_Report.pdf): full report, including the solution canvases in the appendix ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/01-rag-and-agentic-ai-solution-design/HorizonGrid_AI_Solution_Design_Report.pdf))

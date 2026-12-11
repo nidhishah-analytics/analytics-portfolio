@@ -6,10 +6,6 @@ HarbourLine Bank wanted to understand credit risk across its customer base. I wo
 
 The challenge was the number of fields. With 45 to choose from, the work was mostly picking the few that tell the story and arranging them so a risk manager can read the dashboard in a minute.
 
-In the same unit I also built regression and logistic models in Excel (R² 0.79, forecast error MAPE 4.4%).
-
 ## Files in this folder
-- [Methods9_Regression_Modelling_Report.pdf](Methods9_Regression_Modelling_Report.pdf): regression and logistic modelling report for five client cases
-- [Methods9_Regression_Models.xlsx](Methods9_Regression_Models.xlsx): the Excel models behind that report
+- [HarbourLine_Credit_Risk_Dashboard_Report.pdf](HarbourLine_Credit_Risk_Dashboard_Report.pdf): the full project as a PDF, with a cover page, project brief, audience, data elements, design choices, ethics, the live dashboard and the data story ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/10-harbourline-credit-risk-tableau/HarbourLine_Credit_Risk_Dashboard_Report.pdf))
 
-The HarbourLine Tableau dashboard was published on a university-hosted site, so it isn't included here. The Methods9 files above are from the same course and show my regression work in Excel.

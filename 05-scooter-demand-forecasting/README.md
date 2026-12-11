@@ -9,7 +9,7 @@ My first model scored an R² of 0.975. That looked too good, so I dug in and fou
 This is the project I mention most in interviews, because the main lesson wasn't the model. It was learning to be suspicious of a result that looks perfect.
 
 ## Files in this folder
-- [EcoMoveUS_Scooter_Demand_Forecasting.ipynb](EcoMoveUS_Scooter_Demand_Forecasting.ipynb): Python notebook
-- [EcoMoveUS_Scooter_Demand_Forecasting_Report.pdf](EcoMoveUS_Scooter_Demand_Forecasting_Report.pdf): business report
+- [EcoMoveUS_Scooter_Demand_Forecasting.ipynb](EcoMoveUS_Scooter_Demand_Forecasting.ipynb): Python notebook ([open in nbviewer](https://nbviewer.org/github/nidhishah-analytics/analytics-portfolio/blob/main/05-scooter-demand-forecasting/EcoMoveUS_Scooter_Demand_Forecasting.ipynb))
+- [EcoMoveUS_Scooter_Demand_Forecasting_Report.pdf](EcoMoveUS_Scooter_Demand_Forecasting_Report.pdf): business report ([download](https://github.com/nidhishah-analytics/analytics-portfolio/raw/main/05-scooter-demand-forecasting/EcoMoveUS_Scooter_Demand_Forecasting_Report.pdf))
 
 The notebooks were run in Google Colab. The datasets aren't included, so the saved outputs show the results from my original run.
